@@ -1,0 +1,13 @@
+# IELTS Agent – pip requirements
+# Install with: pip install -r requirements.txt
+# (PyTorch must be installed first via setup.sh for correct CUDA build)
+
+# Build dependencies (must be installed first)
+Cython>=0.29
+
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24
+scipy>=1.11
+requests>=2.31
+nemo_toolkit[asr,tts]==1.23.0
